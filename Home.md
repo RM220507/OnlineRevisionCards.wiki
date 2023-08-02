@@ -1,5 +1,4 @@
 # Welcome to the OnlineRevisionCards wiki!
-**Ryan Mitcham - 2023**
 
 This is a relatively simple project web project that I made to test me on revision questions.
 
